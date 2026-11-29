@@ -32,6 +32,7 @@ using DataStructures
 using Base.Threads
 using Latexify, Unitful, ArrayInterface
 import Setfield
+using Setfield: @set!
 using Accessors, ConstructionBase
 import Libdl
 using DocStringExtensions

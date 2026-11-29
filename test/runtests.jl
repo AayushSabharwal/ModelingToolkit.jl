@@ -19,6 +19,7 @@ end
 @time begin
     if GROUP == "All" || GROUP == "InterfaceI"
         @testset "InterfaceI" begin
+            @safetestset "Setfield Compatibility Test" include("setfield_compatibility.jl")
             @safetestset "Linear Algebra Test" include("linalg.jl")
             @safetestset "AbstractSystem Test" include("abstractsystem.jl")
             @safetestset "Variable Scope Tests" include("variable_scope.jl")
