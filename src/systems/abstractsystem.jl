@@ -2232,7 +2232,8 @@ function component_post_processing(expr, isconnector)
                 if $isconnector
                     $Accessors.@reset(res.connector_type=$connector_type(res))
                 end
-                $Accessors.@reset(res.gui_metadata=$GUIMetadata($GlobalRef(@__MODULE__, name)))
+                $Accessors.@reset(res.gui_metadata=$GUIMetadata($GlobalRef(
+                    @__MODULE__, name)))
             else
                 res
             end

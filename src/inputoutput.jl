@@ -319,7 +319,7 @@ function inputs_to_parameters!(state::TransformationState, io)
     @reset structure.graph = complete(new_graph)
 
     @reset sys.eqs = isempty(input_to_parameters) ? equations(sys) :
-                    fast_substitute(equations(sys), input_to_parameters)
+                     fast_substitute(equations(sys), input_to_parameters)
     @reset sys.unknowns = setdiff(unknowns(sys), keys(input_to_parameters))
     ps = parameters(sys)
 
